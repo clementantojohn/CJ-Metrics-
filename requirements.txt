@@ -1,0 +1,7 @@
+streamlit
+Pillow
+openpyxl
+pandas
+plotly
+numpy
+statsmodels
